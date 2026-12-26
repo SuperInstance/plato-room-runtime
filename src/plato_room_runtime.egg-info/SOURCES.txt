@@ -1,3 +1,5 @@
+LICENSE
+README.md
 pyproject.toml
 src/plato_room_runtime/__init__.py
 src/plato_room_runtime/runtime.py
